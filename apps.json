@@ -1,0 +1,87 @@
+{
+  "banner": {
+    "title": "NguyenHia Store",
+    "subtitle": "Ứng dụng Việt - Chất lượng Quốc tế 🇻🇳",
+    "image": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=1200"
+  },
+  "featured": [
+    {
+      "id": 1,
+      "name": "Phở Master",
+      "icon": "🍜",
+      "category": "Ẩm thực",
+      "rating": 4.8,
+      "downloads": "1M+",
+      "size": "45 MB",
+      "developer": "NguyenHia Studio",
+      "description": "Khám phá hơn 500 công thức phở truyền thống Việt Nam. Từ phở Hà Nội đến phở Sài Gòn, tất cả đều có trong ứng dụng này.",
+      "screenshots": ["🥢", "🍲", "🌶️"],
+      "color": "#DA251D"
+    },
+    {
+      "id": 2,
+      "name": "Áo Dài Designer",
+      "icon": "👘",
+      "category": "Thời trang",
+      "rating": 4.6,
+      "downloads": "500K+",
+      "size": "78 MB",
+      "developer": "NguyenHia Studio",
+      "description": "Thiết kế áo dài truyền thống với hàng nghìn mẫu hoa văn độc đáo. Tạo phong cách riêng cho bạn.",
+      "screenshots": ["✨", "🎨", "👗"],
+      "color": "#FFCD00"
+    },
+    {
+      "id": 3,
+      "name": "Hà Nội Maps",
+      "icon": "🗺️",
+      "category": "Du lịch",
+      "rating": 4.9,
+      "downloads": "2M+",
+      "size": "120 MB",
+      "developer": "NguyenHia Studio",
+      "description": "Bản đồ chi tiết 36 phố phường Hà Nội. Khám phá lịch sử, văn hóa và ẩm thực thủ đô.",
+      "screenshots": ["🏛️", "🌳", "🍵"],
+      "color": "#DA251D"
+    },
+    {
+      "id": 4,
+      "name": "Cà Phê Việt",
+      "icon": "☕",
+      "category": "Ẩm thực",
+      "rating": 4.7,
+      "downloads": "800K+",
+      "size": "32 MB",
+      "developer": "NguyenHia Studio",
+      "description": "Học pha chế cà phê Việt Nam đúng điệu: cà phê sữa đá, cà phê trứng, cà phê muối.",
+      "screenshots": ["☕", "🥛", "🧊"],
+      "color": "#8B4513"
+    },
+    {
+      "id": 5,
+      "name": "Tết Festival",
+      "icon": "🧧",
+      "category": "Văn hóa",
+      "rating": 5.0,
+      "downloads": "1.5M+",
+      "size": "95 MB",
+      "developer": "NguyenHia Studio",
+      "description": "Trải nghiệm Tết Nguyên Đán Việt Nam: lì xì, bánh chưng, múa lân và nhiều phong tục truyền thống.",
+      "screenshots": ["🎊", "🐉", "🎆"],
+      "color": "#FFCD00"
+    },
+    {
+      "id": 6,
+      "name": "Vịnh Hạ Long VR",
+      "icon": "🏝️",
+      "category": "Du lịch",
+      "rating": 4.9,
+      "downloads": "600K+",
+      "size": "250 MB",
+      "developer": "NguyenHia Studio",
+      "description": "Tham quan Vịnh Hạ Long bằng công nghệ thực tế ảo. Kỳ quan thiên nhiên thế giới trong tầm tay.",
+      "screenshots": ["⛰️", "🌊", "⛵"],
+      "color": "#00A86B"
+    }
+  ]
+}
